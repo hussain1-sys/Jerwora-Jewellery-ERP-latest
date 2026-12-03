@@ -4,6 +4,34 @@
 
 
 
+\## Live Demo
+
+
+
+Experience the Jewellery ERP application online:
+
+
+
+\*\*\[Launch Live Demo](https://jewellery.codevisionbh.com/dashboard)\*\*
+
+
+
+\## Project Information
+
+
+
+\- Developer: CodeVision
+
+\- Backend: ASP.NET Core (.NET 10)
+
+\- Frontend: Angular / TypeScript
+
+\- Database: Microsoft SQL Server
+
+\- Interface: Arabic \& English
+
+
+
 \### Cloud-Based Gold \& Jewellery Management System
 
 
