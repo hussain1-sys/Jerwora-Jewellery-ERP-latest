@@ -108,13 +108,51 @@ Microsoft SQL Server
 
 
 
-\## Screenshots
+
+
+\## Application Screenshots
 
 
 
-Application screenshots will be added after review.
+\### Jewellery Product Management
+
+!\[Jewellery Products](screenshots/01-jewellery-products.png)
 
 
+
+\### POS Payment Audit
+
+!\[Payment Audit](screenshots/02-payment-audit.png)
+
+
+
+\### Jewellery Purchase Invoice
+
+!\[Jewellery Purchase](screenshots/03-jewellery-purchase.png)
+
+
+
+\### Physical Stock Verification
+
+!\[Physical Stock](screenshots/04-physical-stock.png)
+
+
+
+\### Jewellery Sales Order
+
+!\[Sales Order](screenshots/05-sales-order.png)
+
+
+
+\### Jewellery Exchange
+
+!\[Jewellery Exchange](screenshots/06-jewellery-exchange.png)
+
+
+
+\### Sales Profit by Item
+
+!\[Sales Profit Report](screenshots/07-sales-profit-report.png)
 
 \## Source Code
 
